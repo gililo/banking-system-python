@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    container_name: banking-system-python
+    volumes:
+      - .:/app
+    command: python src/banking_system.py
+    stdin_open: true
+    tty: true
